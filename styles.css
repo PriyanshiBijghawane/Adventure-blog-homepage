@@ -1,0 +1,116 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fdfcfb;
+      color: #333;
+      line-height: 1.6;
+      padding-bottom: 60px;
+      animation: fadeIn 0.6s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Header */
+    header {
+      background-color: #2E8B57;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    section {
+      padding: 2rem 1rem;
+      margin: 1rem;
+      border-radius: 10px;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+    }
+
+    article {
+      text-align: left;
+      padding: 1rem 0;
+      transition: 0.3s;
+    }
+
+    article:hover {
+      transform: translateY(-5px);
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: #777;
+      margin-bottom: 1rem;
+    }
+
+    a {
+      color: #2E8B57;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    figure img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 1rem;
+      float: left;
+      margin-right: 10px; /* Add some space between the image and text */
+
+    }
+
+    .section-mountains { background-color: #E8F5E9; }
+    .section-meghalaya { background-color: #D0F0C0, margin-bottom:5px; }
+    .section-water { background-color: #E3F2FD; }
+    .section-desert { background-color: #FFF3E0; }
+    .section-cycling { background-color: #F3E5F5; }
+
+    footer {
+      background-color: #2E8B57;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    /* Styles for smaller screens */
+    .section {
+      width: 100%;
+    }
+
+    @media (min-width: 768px) {
+      /* Styles for tablets and larger screens */
+      .section {
+        width: 80%;
+        margin: 0 auto; /* Center the container */
+      }
+    }
+
+    @media (min-width: 1024px) {
+      /* Styles for desktops and larger screens */
+      .section {
+        width: 60%;
+      }
+    }
+    
